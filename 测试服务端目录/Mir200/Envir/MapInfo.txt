@@ -1,0 +1,7 @@
+
+[hlmg|hl001	火龙迷宫] ONKILLMON	AllowUseMyShop	NoRecall	NoGuildRecall	NoDearRecall	NoMasterRecall	NoReconnect(3)	DecGameGold(1/1)	NoAllowUseItems(万年雪霜|强效金创药|疗伤药|强效魔法药|鹿血|鹿茸|强效太阳水|太阳水|鸡蛋糕)	Lava(100)	
+[hlyszm|hl002	火龙勇士之墓] ONKILLMON	AllowUseMyShop	NoRecall	NoGuildRecall	NoDearRecall	NoMasterRecall	NoReconnect(3)	DecGameGold(1/1)	NoAllowUseItems(万年雪霜|强效金创药|疗伤药|强效魔法药|鹿血|鹿茸|强效太阳水|太阳水|鸡蛋糕)	Lava(200)	
+[D2083	火龙神殿] ONKILLMON	AllowUseMyShop	NoRecall	NoGuildRecall	NoDearRecall	NoMasterRecall	NoRandomMove	NoPositionMove	NoSafePositionMove	NoReconnect(3)	DecGameGold(1/1)	NoAllowUseItems(随机传送卷|随机传送石)	Lava(500)	
+[yssd|0113	元素圣殿]	NoRecall	NoGuildRecall	NoDearRecall	NoMasterRecall	NoRandomMove	NoPositionMove	NoSafePositionMove	NoReconnect(0)	
+[hero1	密境东区]	AllowUseMyShop	NoRecall	NoGuildRecall	NoDearRecall	NoMasterRecall	NoRandomMove	NoPositionMove	NoSafePositionMove	NoReconnect(0)	
+[hero2|hero1	密境西区]	AllowUseMyShop	NoRecall	NoGuildRecall	NoDearRecall	NoMasterRecall	NoRandomMove	NoPositionMove	NoSafePositionMove	NoReconnect(0)	
